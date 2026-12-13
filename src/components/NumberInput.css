@@ -1,0 +1,117 @@
+.number-input {
+  --ni-bg: #ffffff;
+  --ni-border: #d4d4d8;
+  --ni-border-hover: #a1a1aa;
+  --ni-focus: #0f766e;
+  --ni-focus-ring: rgba(15, 118, 110, 0.16);
+  --ni-label: #27272a;
+  --ni-text: #18181b;
+  --ni-muted: #71717a;
+  --ni-disabled-bg: #f4f4f5;
+  --ni-error: #dc2626;
+  --ni-error-ring: rgba(220, 38, 38, 0.14);
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  text-align: left;
+}
+
+@media (prefers-color-scheme: dark) {
+  .number-input {
+    --ni-bg: #1e2028;
+    --ni-border: #323542;
+    --ni-border-hover: #4b4f62;
+    --ni-focus: #14b8a6;
+    --ni-focus-ring: rgba(20, 184, 166, 0.22);
+    --ni-label: #e4e4e7;
+    --ni-text: #fafafa;
+    --ni-muted: #a1a1aa;
+    --ni-disabled-bg: #181920;
+    --ni-error: #f87171;
+    --ni-error-ring: rgba(248, 113, 113, 0.2);
+  }
+}
+
+.number-input__label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ni-label);
+  line-height: 1.3;
+}
+
+.number-input__control {
+  display: flex;
+  align-items: center;
+  background-color: var(--ni-bg);
+  border: 1px solid var(--ni-border);
+  border-radius: 8px;
+  padding: 0 12px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.number-input__control:hover {
+  border-color: var(--ni-border-hover);
+}
+
+.number-input__control:focus-within {
+  border-color: var(--ni-focus);
+  box-shadow: 0 0 0 3px var(--ni-focus-ring);
+}
+
+.number-input__field {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--ni-text);
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.number-input__field::-webkit-outer-spin-button,
+.number-input__field::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.number-input__field::placeholder {
+  color: var(--ni-muted);
+}
+
+.number-input__field:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.number-input__control:has(.number-input__field:disabled) {
+  background-color: var(--ni-disabled-bg);
+  cursor: not-allowed;
+}
+
+.number-input__unit {
+  margin-left: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ni-muted);
+  user-select: none;
+}
+
+.number-input--error .number-input__control {
+  border-color: var(--ni-error);
+}
+
+.number-input--error .number-input__control:focus-within {
+  box-shadow: 0 0 0 3px var(--ni-error-ring);
+}
+
+.number-input__error {
+  font-size: 0.8rem;
+  color: var(--ni-error);
+  line-height: 1.3;
+}
