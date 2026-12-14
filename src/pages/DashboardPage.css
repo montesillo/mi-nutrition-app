@@ -8,7 +8,7 @@
 }
 
 .dashboard-page__header {
-  margin-bottom: 32px;
+  margin-bottom: 28px;
 }
 
 .dashboard-page__title {
@@ -23,6 +23,10 @@
   margin: 0;
   font-size: 0.95rem;
   color: var(--text);
+}
+
+.dashboard-page__chart {
+  margin-bottom: 24px;
 }
 
 .dashboard-page__content {

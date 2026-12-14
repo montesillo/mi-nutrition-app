@@ -9,7 +9,7 @@ Actúa como un desarrollador Senior Fullstack especializado en React, React Nati
 - **Etapa 4:** Generación y seguimiento de entrenamientos de gimnasio por niveles.
 
 ## Stack Tecnológico
-- **Frontend (MVP):** Vite + React (JavaScript puro, sin TypeScript por ahora) + CSS.
+- **Frontend (MVP):** Vite + React (JavaScript puro, sin TypeScript por ahora) + CSS + Recharts (gráficas de evolución de métricas).
 - **Backend:** API REST desacoplada en Node.js (pensada para ser consumida tanto por la web como por la futura app en React Native).
 
 ## Reglas de Arquitectura y Código

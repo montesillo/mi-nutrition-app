@@ -1,4 +1,5 @@
 import useMetrics from '../hooks/useMetrics';
+import MetricsChart from '../features/metrics/components/MetricsChart';
 import MetricsForm from '../features/metrics/components/MetricsForm';
 import MetricsHistory from '../features/metrics/components/MetricsHistory';
 import './DashboardPage.css';
@@ -15,6 +16,10 @@ function DashboardPage() {
           masa muscular.
         </p>
       </header>
+
+      <div className="dashboard-page__chart">
+        <MetricsChart metrics={metrics} />
+      </div>
 
       <div className="dashboard-page__content">
         <div className="dashboard-page__form-column">
