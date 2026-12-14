@@ -1,0 +1,131 @@
+.metrics-history {
+  --mh-surface: #f9fafb;
+  --mh-surface-hover: #f4f4f5;
+  --mh-accent: #0f766e;
+  --mh-accent-bg: rgba(15, 118, 110, 0.1);
+
+  width: 100%;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background-color: var(--bg);
+  text-align: left;
+  box-shadow: var(--shadow);
+  box-sizing: border-box;
+}
+
+@media (prefers-color-scheme: dark) {
+  .metrics-history {
+    --mh-surface: #1e2028;
+    --mh-surface-hover: #252834;
+    --mh-accent: #14b8a6;
+    --mh-accent-bg: rgba(20, 184, 166, 0.14);
+  }
+}
+
+.metrics-history__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.metrics-history__title {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.metrics-history__subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+.metrics-history__count {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--mh-accent);
+  background-color: var(--mh-accent-bg);
+}
+
+.metrics-history__empty {
+  padding: 28px 16px;
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.metrics-history__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.metrics-history__item {
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background-color: var(--mh-surface);
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.metrics-history__item:hover {
+  background-color: var(--mh-surface-hover);
+}
+
+.metrics-history__date {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--mh-accent);
+  margin-bottom: 10px;
+}
+
+.metrics-history__values {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metrics-history__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.metrics-history__stat dt {
+  font-size: 0.75rem;
+  color: var(--text);
+}
+
+.metrics-history__stat dd {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.metrics-history__stat dd span {
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+@media (max-width: 520px) {
+  .metrics-history__values {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,56 @@
+.metrics-form-card {
+  width: 100%;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background-color: var(--bg);
+  text-align: left;
+  box-shadow: var(--shadow);
+  box-sizing: border-box;
+}
+
+.metrics-form-card__header {
+  margin-bottom: 20px;
+}
+
+.metrics-form-card__title {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.metrics-form-card__subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+.metrics-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.metrics-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.metrics-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 4px;
+}
+
+@media (max-width: 520px) {
+  .metrics-form__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metrics-form__actions {
+    flex-direction: column-reverse;
+  }
+}
